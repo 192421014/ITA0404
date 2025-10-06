@@ -1,0 +1,6 @@
+name <- readline(prompt = "Enter your name: ")
+age <- readline(prompt = "Enter your age: ")
+age <- as.numeric(age)
+cat("Hello,", name, "!\n")
+cat("Your age is:", age, "\n")
+cat("R version installed:", R.version.string, "\n")
